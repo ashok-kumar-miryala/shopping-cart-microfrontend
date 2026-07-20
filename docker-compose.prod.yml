@@ -1,0 +1,104 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# docker-compose.prod.yml – Production Environment
+#
+# Multi-stage builds produce optimised webpack bundles served by nginx.
+# Each MFE is a static asset server; only the backend is a Node process.
+#
+# Usage:
+#   docker compose -f docker-compose.prod.yml up --build -d
+#   docker compose -f docker-compose.prod.yml down
+#
+# Ports exposed to host:
+#   http://localhost:3000  – Shell (Host)
+#   http://localhost:3001  – Products MFE
+#   http://localhost:3002  – Cart MFE
+#   http://localhost:3003  – Checkout MFE
+#   http://localhost:4000  – Backend API
+#
+# To deploy to a different host, override REACT_APP_API_URL as a build arg:
+#   REACT_APP_API_URL=https://api.yourdomain.com/api/v1 \
+#     docker compose -f docker-compose.prod.yml up --build -d
+# ─────────────────────────────────────────────────────────────────────────────
+
+name: shopping-cart-mf-prod
+
+services:
+
+  # ── Backend ─────────────────────────────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: production
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    environment:
+      PORT: 4000
+      NODE_ENV: production
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:4000/api/v1/products"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  # ── Products MFE ─────────────────────────────────────────────────────────────
+  products:
+    build:
+      context: .
+      dockerfile: products/Dockerfile
+      target: production
+      args:
+        REACT_APP_API_URL: ${REACT_APP_API_URL:-http://localhost:4000/api/v1}
+    restart: unless-stopped
+    ports:
+      - "3001:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  # ── Cart MFE ─────────────────────────────────────────────────────────────────
+  cart:
+    build:
+      context: .
+      dockerfile: cart/Dockerfile
+      target: production
+      args:
+        REACT_APP_API_URL: ${REACT_APP_API_URL:-http://localhost:4000/api/v1}
+    restart: unless-stopped
+    ports:
+      - "3002:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  # ── Checkout MFE ─────────────────────────────────────────────────────────────
+  checkout:
+    build:
+      context: .
+      dockerfile: checkout/Dockerfile
+      target: production
+      args:
+        REACT_APP_API_URL: ${REACT_APP_API_URL:-http://localhost:4000/api/v1}
+    restart: unless-stopped
+    ports:
+      - "3003:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  # ── Shell (Host) ─────────────────────────────────────────────────────────────
+  shell:
+    build:
+      context: .
+      dockerfile: shell/Dockerfile
+      target: production
+      args:
+        REACT_APP_API_URL: ${REACT_APP_API_URL:-http://localhost:4000/api/v1}
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    depends_on:
+      - products
+      - cart
+      - checkout

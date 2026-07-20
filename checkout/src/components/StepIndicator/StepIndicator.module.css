@@ -1,0 +1,98 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 24px 0 28px;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: default;
+  padding: 0 4px;
+}
+
+.step[disabled] {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+/* Clickable completed steps */
+.step:not([disabled]):not(.current) {
+  cursor: pointer;
+}
+
+.circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #e2e8f0;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.num {
+  font-size: 14px;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+.check {
+  font-size: 16px;
+  color: #fff;
+}
+
+/* Current step */
+.current .circle {
+  border-color: #4f46e5;
+  background: #4f46e5;
+}
+
+.current .num {
+  color: #fff;
+}
+
+/* Completed step */
+.completed .circle {
+  border-color: #16a34a;
+  background: #16a34a;
+}
+
+/* Labels */
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+.current .label {
+  color: #4f46e5;
+}
+
+.completed .label {
+  color: #16a34a;
+}
+
+/* Connector line between steps */
+.connector {
+  flex: 1;
+  max-width: 80px;
+  height: 2px;
+  background: #e2e8f0;
+  margin-bottom: 20px; /* align with circle centre */
+  transition: background 0.3s;
+}
+
+.connectorDone {
+  background: #16a34a;
+}

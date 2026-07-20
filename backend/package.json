@@ -1,0 +1,16 @@
+{
+  "name": "@shopping-cart-mf/backend",
+  "version": "1.0.0",
+  "description": "Fake REST API backend using JSON Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

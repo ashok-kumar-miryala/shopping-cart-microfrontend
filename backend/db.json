@@ -1,0 +1,848 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Noise-Cancelling Headphones",
+      "description": "Premium over-ear headphones with 30-hour battery life, active noise cancellation and Hi-Res Audio certification.",
+      "price": 299.99,
+      "originalPrice": 349.99,
+      "category": "electronics",
+      "brand": "SoundPro",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=400&q=80"
+      ],
+      "rating": 4.7,
+      "reviewCount": 1284,
+      "stock": 45,
+      "sku": "SP-WNC-001",
+      "tags": [
+        "wireless",
+        "noise-cancelling",
+        "bluetooth"
+      ],
+      "inStock": true,
+      "featured": true,
+      "discount": 14
+    },
+    {
+      "id": "10",
+      "name": "Non-Stick Cookware Set (10-pc)",
+      "description": "Hard-anodized aluminium cookware with non-stick interior, oven-safe to 400°F and ergonomic handles.",
+      "price": 189.99,
+      "originalPrice": 249.99,
+      "category": "home",
+      "brand": "ChefElite",
+      "image": "https://images.unsplash.com/photo-1584990347449-a2f4b52abde5?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1584990347449-a2f4b52abde5?w=400&q=80"
+      ],
+      "rating": 4.7,
+      "reviewCount": 1120,
+      "stock": 85,
+      "sku": "CE-CWS-10",
+      "tags": [
+        "cookware",
+        "non-stick",
+        "kitchen"
+      ],
+      "inStock": true,
+      "featured": true,
+      "discount": 24
+    },
+    {
+      "id": "11",
+      "name": "Memory Foam Mattress Queen",
+      "description": "12-inch hybrid memory foam mattress with cooling gel top layer, motion isolation and 10-year warranty.",
+      "price": 599.99,
+      "originalPrice": 799.99,
+      "category": "home",
+      "brand": "DreamRest",
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80"
+      ],
+      "rating": 4.6,
+      "reviewCount": 843,
+      "stock": 30,
+      "sku": "DR-MFM-Q12",
+      "tags": [
+        "mattress",
+        "memory-foam",
+        "queen"
+      ],
+      "inStock": true,
+      "featured": true,
+      "discount": 25
+    },
+    {
+      "id": "12",
+      "name": "Robot Vacuum Cleaner",
+      "description": "Smart robot vacuum with LiDAR navigation, auto-empty base, 3000Pa suction and app/voice control.",
+      "price": 399.99,
+      "originalPrice": 499.99,
+      "category": "home",
+      "brand": "CleanBot",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80"
+      ],
+      "rating": 4.5,
+      "reviewCount": 987,
+      "stock": 60,
+      "sku": "CB-RVC-LDR",
+      "tags": [
+        "robot",
+        "vacuum",
+        "smart-home"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 20
+    },
+    {
+      "id": "13",
+      "name": "Ceramic Table Lamp Set (2)",
+      "description": "Hand-crafted ceramic table lamps with linen shades. Warm LED bulbs included. Perfect for bedside or living room.",
+      "price": 74.99,
+      "originalPrice": 99.99,
+      "category": "home",
+      "brand": "LumiHome",
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&q=80"
+      ],
+      "rating": 4.3,
+      "reviewCount": 412,
+      "stock": 95,
+      "sku": "LH-CTL-2PK",
+      "tags": [
+        "lamp",
+        "ceramic",
+        "decor"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 25
+    },
+    {
+      "id": "14",
+      "name": "JavaScript: The Definitive Guide",
+      "description": "7th edition covering ES2020+, Node.js, modules, async programming and web APIs. Essential reference for JS developers.",
+      "price": 49.99,
+      "originalPrice": 64.99,
+      "category": "books",
+      "brand": "O'Reilly Media",
+      "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=400&q=80"
+      ],
+      "rating": 4.8,
+      "reviewCount": 3241,
+      "stock": 500,
+      "sku": "OR-JSDG-7ED",
+      "tags": [
+        "javascript",
+        "programming",
+        "web-development"
+      ],
+      "inStock": true,
+      "featured": true,
+      "discount": 23
+    },
+    {
+      "id": "15",
+      "name": "Clean Code",
+      "description": "A handbook of agile software craftsmanship by Robert C. Martin. Widely regarded as a must-read for every developer.",
+      "price": 34.99,
+      "originalPrice": 44.99,
+      "category": "books",
+      "brand": "Prentice Hall",
+      "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&q=80"
+      ],
+      "rating": 4.9,
+      "reviewCount": 5892,
+      "stock": 800,
+      "sku": "PH-CC-MARTIN",
+      "tags": [
+        "clean-code",
+        "programming",
+        "best-practices"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 22
+    },
+    {
+      "id": "16",
+      "name": "Atomic Habits",
+      "description": "An easy and proven way to build good habits and break bad ones by James Clear. #1 New York Times bestseller.",
+      "price": 18.99,
+      "originalPrice": 27.99,
+      "category": "books",
+      "brand": "Avery Publishing",
+      "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=400&q=80"
+      ],
+      "rating": 4.8,
+      "reviewCount": 12540,
+      "stock": 1200,
+      "sku": "AV-AH-CLEAR",
+      "tags": [
+        "habits",
+        "self-help",
+        "productivity"
+      ],
+      "inStock": true,
+      "featured": true,
+      "discount": 32
+    },
+    {
+      "id": "17",
+      "name": "Mountain Bike 29\"",
+      "description": "Full-suspension mountain bike with 29\" wheels, Shimano 21-speed drivetrain and hydraulic disc brakes.",
+      "price": 849.99,
+      "originalPrice": 1099.99,
+      "category": "sports",
+      "brand": "TrailBlazer",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80"
+      ],
+      "rating": 4.6,
+      "reviewCount": 432,
+      "stock": 25,
+      "sku": "TB-MTB-29FS",
+      "tags": [
+        "mountain-bike",
+        "cycling",
+        "outdoor"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 23
+    },
+    {
+      "id": "18",
+      "name": "Adjustable Dumbbell Set",
+      "description": "Select-a-weight dumbbells adjusting from 5 to 52.5 lbs each in 2.5 lb increments. Replaces 15 pairs of dumbbells.",
+      "price": 349.99,
+      "originalPrice": 429.99,
+      "category": "sports",
+      "brand": "IronFit",
+      "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&q=80"
+      ],
+      "rating": 4.7,
+      "reviewCount": 1876,
+      "stock": 40,
+      "sku": "IF-ADS-5525",
+      "tags": [
+        "dumbbells",
+        "fitness",
+        "home-gym"
+      ],
+      "inStock": true,
+      "featured": true,
+      "discount": 19
+    },
+    {
+      "id": "19",
+      "name": "Yoga Mat Premium",
+      "description": "6mm thick eco-friendly TPE yoga mat with alignment lines, carrying strap and non-slip surface.",
+      "price": 44.99,
+      "originalPrice": 59.99,
+      "category": "sports",
+      "brand": "ZenFit",
+      "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&q=80"
+      ],
+      "rating": 4.5,
+      "reviewCount": 2341,
+      "stock": 350,
+      "sku": "ZF-YMP-6MM",
+      "tags": [
+        "yoga",
+        "mat",
+        "fitness"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 25
+    },
+    {
+      "id": "2",
+      "name": "4K Ultra HD Smart TV 55\"",
+      "description": "Crystal-clear 4K display with built-in streaming apps, voice control and HDMI 2.1 ports.",
+      "price": 699.99,
+      "originalPrice": 899.99,
+      "category": "electronics",
+      "brand": "VisionTech",
+      "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=400&q=80"
+      ],
+      "rating": 4.5,
+      "reviewCount": 876,
+      "stock": 20,
+      "sku": "VT-TV-4K55",
+      "tags": [
+        "4K",
+        "smart-tv",
+        "streaming"
+      ],
+      "inStock": true,
+      "featured": true,
+      "discount": 22
+    },
+    {
+      "id": "20",
+      "name": "Stainless Steel Water Bottle 32oz",
+      "description": "Double-wall vacuum insulated bottle keeping drinks cold 24h/hot 12h. BPA-free, leak-proof lid with carrying loop.",
+      "price": 34.99,
+      "originalPrice": 44.99,
+      "category": "sports",
+      "brand": "HydroFlow",
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&q=80"
+      ],
+      "rating": 4.6,
+      "reviewCount": 3450,
+      "stock": 700,
+      "sku": "HF-SSB-32OZ",
+      "tags": [
+        "water-bottle",
+        "insulated",
+        "hydration"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 22
+    },
+    {
+      "id": "21",
+      "name": "Laptop Backpack 30L",
+      "description": "Anti-theft backpack with USB charging port, 15.6\" laptop compartment, hidden pockets and rain cover.",
+      "price": 69.99,
+      "originalPrice": 89.99,
+      "category": "home",
+      "brand": "SafePack",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80"
+      ],
+      "rating": 4.5,
+      "reviewCount": 876,
+      "stock": 220,
+      "sku": "SP-LBP-30L",
+      "tags": [
+        "backpack",
+        "laptop",
+        "travel"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 22
+    },
+    {
+      "id": "22",
+      "name": "Smart Watch Series 8",
+      "description": "Advanced health tracking smartwatch with ECG, blood oxygen, always-on display and 18-day battery life.",
+      "price": 249.99,
+      "originalPrice": 299.99,
+      "category": "electronics",
+      "brand": "Mobilex",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80"
+      ],
+      "rating": 4.7,
+      "reviewCount": 1543,
+      "stock": 90,
+      "sku": "MX-SWS8-BLK",
+      "tags": [
+        "smartwatch",
+        "health",
+        "wearable"
+      ],
+      "inStock": true,
+      "featured": true,
+      "discount": 17
+    },
+    {
+      "id": "23",
+      "name": "Wireless Charging Pad (3-in-1)",
+      "description": "Charge phone, earbuds and watch simultaneously. 15W fast-charge, Qi certified, LED indicator.",
+      "price": 49.99,
+      "originalPrice": 69.99,
+      "category": "electronics",
+      "brand": "ChargePro",
+      "image": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=400&q=80"
+      ],
+      "rating": 4.4,
+      "reviewCount": 634,
+      "stock": 180,
+      "sku": "CP-WCP-3IN1",
+      "tags": [
+        "wireless-charging",
+        "qi",
+        "accessories"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 29
+    },
+    {
+      "id": "24",
+      "name": "Air Fryer XL 5.8 Qt",
+      "description": "Digital air fryer with 8 presets, 400°F max temp, non-stick basket and dishwasher-safe parts.",
+      "price": 99.99,
+      "originalPrice": 129.99,
+      "category": "home",
+      "brand": "CrispAir",
+      "image": "https://images.unsplash.com/photo-1626957341926-98752fc2ba51?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1626957341926-98752fc2ba51?w=400&q=80"
+      ],
+      "rating": 4.6,
+      "reviewCount": 4230,
+      "stock": 120,
+      "sku": "CA-AFX-58QT",
+      "tags": [
+        "air-fryer",
+        "kitchen",
+        "cooking"
+      ],
+      "inStock": true,
+      "featured": true,
+      "discount": 23
+    },
+    {
+      "id": "25",
+      "name": "Winter Puffer Jacket",
+      "description": "550-fill power down puffer jacket with water-resistant shell, adjustable hood and internal storm cuffs.",
+      "price": 149.99,
+      "originalPrice": 199.99,
+      "category": "clothing",
+      "brand": "ArcticLayer",
+      "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=400&q=80"
+      ],
+      "rating": 4.5,
+      "reviewCount": 743,
+      "stock": 95,
+      "sku": "AL-WPJ-DOWN",
+      "tags": [
+        "jacket",
+        "winter",
+        "down"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 25
+    },
+    {
+      "id": "26",
+      "name": "Design Thinking Book",
+      "description": "Comprehensive guide to human-centered design by IDEO. Covers prototyping, empathy mapping and iteration.",
+      "price": 29.99,
+      "originalPrice": 39.99,
+      "category": "books",
+      "brand": "Harper Business",
+      "image": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&q=80"
+      ],
+      "rating": 4.6,
+      "reviewCount": 1234,
+      "stock": 400,
+      "sku": "HB-DT-IDEO",
+      "tags": [
+        "design",
+        "ux",
+        "creative"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 25
+    },
+    {
+      "id": "27",
+      "name": "Resistance Bands Set (11-pc)",
+      "description": "Set of 5 resistance levels (10–50 lbs) with door anchor, ankle straps, handles and carry bag.",
+      "price": 27.99,
+      "originalPrice": 39.99,
+      "category": "sports",
+      "brand": "IronFit",
+      "image": "https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=400&q=80"
+      ],
+      "rating": 4.4,
+      "reviewCount": 3876,
+      "stock": 600,
+      "sku": "IF-RBS-11PC",
+      "tags": [
+        "resistance-bands",
+        "fitness",
+        "home-gym"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 30
+    },
+    {
+      "id": "28",
+      "name": "Espresso Machine",
+      "description": "15-bar pump espresso machine with built-in milk frother, 1.8L removable water tank and self-cleaning function.",
+      "price": 179.99,
+      "originalPrice": 229.99,
+      "category": "home",
+      "brand": "BrewMaster",
+      "image": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400&q=80"
+      ],
+      "rating": 4.5,
+      "reviewCount": 987,
+      "stock": 65,
+      "sku": "BM-EM-15BAR",
+      "tags": [
+        "espresso",
+        "coffee",
+        "kitchen"
+      ],
+      "inStock": true,
+      "featured": true,
+      "discount": 22
+    },
+    {
+      "id": "29",
+      "name": "Casual Sneakers Low-Top",
+      "description": "Premium leather low-top sneakers with cushioned insole, vulcanized rubber sole and minimalist design.",
+      "price": 89.99,
+      "originalPrice": 114.99,
+      "category": "clothing",
+      "brand": "UrbanThreads",
+      "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400&q=80"
+      ],
+      "rating": 4.3,
+      "reviewCount": 1543,
+      "stock": 280,
+      "sku": "UT-CSN-LT",
+      "tags": [
+        "sneakers",
+        "casual",
+        "leather"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 22
+    },
+    {
+      "id": "3",
+      "name": "Mechanical Gaming Keyboard",
+      "description": "RGB backlit mechanical keyboard with Cherry MX switches, N-key rollover and detachable USB-C cable.",
+      "price": 149.99,
+      "originalPrice": 179.99,
+      "category": "electronics",
+      "brand": "KeyMaster",
+      "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400&q=80"
+      ],
+      "rating": 4.6,
+      "reviewCount": 532,
+      "stock": 78,
+      "sku": "KM-MK-RGB01",
+      "tags": [
+        "gaming",
+        "mechanical",
+        "rgb"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 17
+    },
+    {
+      "id": "30",
+      "name": "Webcam 4K Pro",
+      "description": "4K 30fps webcam with Sony sensor, built-in dual noise-cancelling mics, auto-focus and privacy shutter.",
+      "price": 139.99,
+      "originalPrice": 179.99,
+      "category": "electronics",
+      "brand": "PixelCam",
+      "image": "https://images.unsplash.com/photo-1587826080692-f439cd0b70da?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1587826080692-f439cd0b70da?w=400&q=80"
+      ],
+      "rating": 4.6,
+      "reviewCount": 876,
+      "stock": 110,
+      "sku": "PC-WC4K-PRO",
+      "tags": [
+        "webcam",
+        "streaming",
+        "video-call"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 22
+    },
+    {
+      "id": "4",
+      "name": "Smartphone Pro Max 15",
+      "description": "Latest flagship smartphone with 200MP camera system, 6.7\" AMOLED display and all-day battery.",
+      "price": 1099.99,
+      "originalPrice": 1199.99,
+      "category": "electronics",
+      "brand": "Mobilex",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&q=80",
+        "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=400&q=80"
+      ],
+      "rating": 4.8,
+      "reviewCount": 2341,
+      "stock": 150,
+      "sku": "MX-SP-PRO15",
+      "tags": [
+        "smartphone",
+        "flagship",
+        "camera"
+      ],
+      "inStock": true,
+      "featured": true,
+      "discount": 8
+    },
+    {
+      "id": "5",
+      "name": "Portable Bluetooth Speaker",
+      "description": "Waterproof IPX7 speaker with 360° sound, 24-hour playtime and built-in power bank.",
+      "price": 89.99,
+      "originalPrice": 119.99,
+      "category": "electronics",
+      "brand": "SoundPro",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&q=80"
+      ],
+      "rating": 4.4,
+      "reviewCount": 723,
+      "stock": 200,
+      "sku": "SP-BTS-360",
+      "tags": [
+        "bluetooth",
+        "waterproof",
+        "portable"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 25
+    },
+    {
+      "id": "6",
+      "name": "Men's Running Shoes",
+      "description": "Lightweight performance running shoes with responsive cushioning, breathable mesh upper and durable outsole.",
+      "price": 129.99,
+      "originalPrice": 159.99,
+      "category": "clothing",
+      "brand": "SwiftRun",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80",
+        "https://images.unsplash.com/photo-1608231387042-66d1773d3028?w=400&q=80"
+      ],
+      "rating": 4.5,
+      "reviewCount": 1876,
+      "stock": 320,
+      "sku": "SR-MRS-001",
+      "tags": [
+        "running",
+        "shoes",
+        "athletic"
+      ],
+      "inStock": true,
+      "featured": true,
+      "discount": 19
+    },
+    {
+      "id": "7",
+      "name": "Women's Yoga Leggings",
+      "description": "High-waisted, four-way stretch leggings with moisture-wicking fabric, hidden pocket and flatlock seams.",
+      "price": 59.99,
+      "originalPrice": 79.99,
+      "category": "clothing",
+      "brand": "FlexWear",
+      "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400&q=80"
+      ],
+      "rating": 4.6,
+      "reviewCount": 942,
+      "stock": 450,
+      "sku": "FW-WYL-HW",
+      "tags": [
+        "yoga",
+        "leggings",
+        "activewear"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 25
+    },
+    {
+      "id": "8",
+      "name": "Classic Denim Jacket",
+      "description": "Timeless button-front denim jacket in 100% cotton with chest pockets and adjustable waist tabs.",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "category": "clothing",
+      "brand": "UrbanThreads",
+      "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=400&q=80"
+      ],
+      "rating": 4.3,
+      "reviewCount": 654,
+      "stock": 180,
+      "sku": "UT-CDJ-BLUE",
+      "tags": [
+        "denim",
+        "jacket",
+        "casual"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 20
+    },
+    {
+      "id": "9",
+      "name": "Premium Cotton T-Shirt Pack (3)",
+      "description": "Pack of three premium combed cotton crew-neck tees. Pre-shrunk, soft fabric, available in multiple colors.",
+      "price": 39.99,
+      "originalPrice": 54.99,
+      "category": "clothing",
+      "brand": "BasicLux",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&q=80"
+      ],
+      "rating": 4.4,
+      "reviewCount": 2100,
+      "stock": 600,
+      "sku": "BL-PCT-3PK",
+      "tags": [
+        "t-shirt",
+        "cotton",
+        "basics"
+      ],
+      "inStock": true,
+      "featured": false,
+      "discount": 27
+    }
+  ],
+  "cart": [
+    {
+      "id": "cart-1",
+      "userId": "guest",
+      "items": [],
+      "updatedAt": "2026-07-20T10:02:03.569Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-1784541674840-W2E22R",
+      "userId": "guest",
+      "items": [
+        {
+          "id": "1",
+          "name": "Headphones",
+          "price": 299.99,
+          "quantity": 2
+        }
+      ],
+      "shipping": {
+        "firstName": "Jane",
+        "lastName": "Doe",
+        "email": "jane@test.com",
+        "address": "123 Main St"
+      },
+      "payment": {
+        "method": "credit_card",
+        "last4": "1111"
+      },
+      "subtotal": 599.98,
+      "tax": 48,
+      "shippingCost": 0,
+      "total": 647.98,
+      "status": "processing",
+      "estimatedDelivery": "2026-07-27",
+      "createdAt": "2026-07-20T10:01:14.840Z"
+    },
+    {
+      "id": "ORD-1784541723567-U3FMUK",
+      "userId": "guest",
+      "items": [
+        {
+          "id": "1",
+          "name": "H",
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "shipping": {},
+      "payment": {
+        "method": "credit_card",
+        "last4": "1111"
+      },
+      "subtotal": 10,
+      "tax": 0.8,
+      "shippingCost": 9.99,
+      "total": 20.79,
+      "status": "processing",
+      "estimatedDelivery": "2026-07-24",
+      "createdAt": "2026-07-20T10:02:03.567Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-1",
+      "email": "demo@example.com",
+      "password": "Demo1234",
+      "firstName": "Demo",
+      "lastName": "User",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "coupon-1",
+      "code": "SAVE10",
+      "discount": 10,
+      "discountType": "percentage",
+      "minOrderValue": 50,
+      "active": true
+    },
+    {
+      "id": "coupon-2",
+      "code": "FLAT20",
+      "discount": 20,
+      "discountType": "flat",
+      "minOrderValue": 100,
+      "active": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "shopping-cart-mf",
+  "version": "1.0.0",
+  "description": "Production-ready Shopping Cart with Micro Frontend Architecture",
+  "private": true,
+  "workspaces": [
+    "shell",
+    "products",
+    "cart",
+    "checkout",
+    "shared",
+    "backend"
+  ],
+  "scripts": {
+    "install-all": "npm install && npm install --workspace=shell && npm install --workspace=products && npm install --workspace=cart && npm install --workspace=checkout && npm install --workspace=shared && npm install --workspace=backend",
+    "dev": "npm run dev --workspace=shell",
+    "dev:shell": "npm run dev --workspace=shell",
+    "dev:products": "npm run dev --workspace=products",
+    "dev:cart": "npm run dev --workspace=cart",
+    "dev:checkout": "npm run dev --workspace=checkout",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:all": "npm run dev:backend & npm run dev:products & npm run dev:cart & npm run dev:checkout & npm run dev:shell",
+    "start:backend": "npm run start --workspace=backend",
+    "build": "npm run build --workspace=shell && npm run build --workspace=products && npm run build --workspace=cart && npm run build --workspace=checkout",
+    "lint": "npm run lint --workspace=shell && npm run lint --workspace=products && npm run lint --workspace=cart && npm run lint --workspace=checkout && npm run lint --workspace=shared",
+    "format": "npm run format --workspace=shell && npm run format --workspace=products && npm run format --workspace=cart && npm run format --workspace=checkout && npm run format --workspace=shared"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}

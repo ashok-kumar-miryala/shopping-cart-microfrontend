@@ -1,0 +1,112 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# docker-compose.yml – Development Environment
+#
+# Starts all services with hot-reload (webpack-dev-server + nodemon).
+# Source code is volume-mounted so changes are reflected instantly.
+#
+# Usage:
+#   docker compose up                     # start all services
+#   docker compose up backend products    # start specific services
+#   docker compose logs -f shell          # tail logs for one service
+#   docker compose down                   # stop and remove containers
+#
+# Ports exposed to host:
+#   http://localhost:3000  – Shell (Host)
+#   http://localhost:3001  – Products MFE
+#   http://localhost:3002  – Cart MFE
+#   http://localhost:3003  – Checkout MFE
+#   http://localhost:4000  – Backend API
+# ─────────────────────────────────────────────────────────────────────────────
+
+name: shopping-cart-mf-dev
+
+services:
+
+  # ── Backend ─────────────────────────────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: development
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./backend:/app
+      - /app/node_modules        # keep container's node_modules
+    environment:
+      PORT: 4000
+      NODE_ENV: development
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:4000/api/v1/products"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  # ── Products MFE ─────────────────────────────────────────────────────────────
+  products:
+    build:
+      context: .
+      dockerfile: products/Dockerfile
+      target: development
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./products/src:/workspace/products/src
+      - ./shared/src:/workspace/shared/src
+    environment:
+      REACT_APP_API_URL: http://localhost:4000/api/v1
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  # ── Cart MFE ─────────────────────────────────────────────────────────────────
+  cart:
+    build:
+      context: .
+      dockerfile: cart/Dockerfile
+      target: development
+    ports:
+      - "3002:3002"
+    volumes:
+      - ./cart/src:/workspace/cart/src
+      - ./shared/src:/workspace/shared/src
+    environment:
+      REACT_APP_API_URL: http://localhost:4000/api/v1
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  # ── Checkout MFE ─────────────────────────────────────────────────────────────
+  checkout:
+    build:
+      context: .
+      dockerfile: checkout/Dockerfile
+      target: development
+    ports:
+      - "3003:3003"
+    volumes:
+      - ./checkout/src:/workspace/checkout/src
+      - ./shared/src:/workspace/shared/src
+    environment:
+      REACT_APP_API_URL: http://localhost:4000/api/v1
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  # ── Shell (Host) ─────────────────────────────────────────────────────────────
+  shell:
+    build:
+      context: .
+      dockerfile: shell/Dockerfile
+      target: development
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./shell/src:/workspace/shell/src
+      - ./shared/src:/workspace/shared/src
+    environment:
+      REACT_APP_API_URL: http://localhost:4000/api/v1
+    depends_on:
+      - products
+      - cart
+      - checkout
